@@ -1,33 +1,39 @@
-# Huz Expense
+<p>
+  <img src="assets/banner.svg" alt="Huz Expense, a family expense tracker for Windows" width="880">
+</p>
 
-A family expense tracker.
+Amounts are shown in Indian rupees with Indian digit grouping. Sign in with Google and your entries sync between devices that use the same Google account.
 
 ## Download for Windows
 
-[Download the latest installer](https://github.com/HUZ-Apps/huz-expense-downloads/releases/latest)
+<p>
+  <a href="https://github.com/HUZ-Apps/huz-expense-downloads/releases/download/v0.1.0/HuzExpense-0.1.0-setup.exe"><img src="assets/download-button.svg" alt="Download Huz Expense for Windows" width="320"></a>
+</p>
 
-For 64-bit Windows.
+Version 0.1.0, file `HuzExpense-0.1.0-setup.exe`, 18.3 MB, for 64-bit Windows.
 
-1. On the download page, choose `HuzExpense-0.1.0-setup.exe`.
+## What you get
+
+- Shared family ledgers with Owner, Editor and Viewer roles, plus a private personal ledger for yourself.
+- Monthly view with categories and budgets.
+- Repeating items such as rent and salary that add their entries on their own.
+- Reminders that help you add entries.
+- Import entries from Excel (.xlsx) or CSV. Export to Excel or CSV.
+- Optional app lock with a PIN.
+- Keyboard shortcuts on Windows. Press N for a new entry, Ctrl+F to search, left and right arrows to change month, and F1 for the list of shortcuts.
+
+## Install
+
+1. Download the installer with the button above.
 2. Run the file. The installer is not code signed yet, so Windows may show "Windows protected your PC". Only if you downloaded the file from this page, choose **More info** and then **Run anyway**.
 3. Open Huz Expense and sign in with Google.
 
-## Check your download
+## Privacy
 
-SHA-256 of version 0.1.0:
-
-```
-e155c5defeced943c694de95ee4d052f2370c86867020e554a5f39752829dff7
-```
-
-To compare, run this in PowerShell in the folder that holds the file:
-
-```powershell
-(Get-FileHash .\HuzExpense-0.1.0-setup.exe).Hash.ToLower()
-```
+No ads, no analytics, no crash reporting. Your data is not sold. Entries are stored in a Google Firebase cloud database.
 
 ## Ownership
 
 Huz Expense is not open source. Copyright 2026 HUZ Apps. All rights reserved.
 
-This page offers the installer only. It does not contain the source code.
+This page offers the installer only and does not contain the source code.

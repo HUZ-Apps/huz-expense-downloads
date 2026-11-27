@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Huz Expense for Windows</title>
+<meta name="description" content="Huz Expense is a family expense tracker for Windows with shared family ledgers, budgets, recurring entries and reminders. Download the 64-bit installer.">
+<style>
+:root{
+  --primary:#1D4F91;
+  --primary-soft:#E0EAF7;
+  --bg:#F5F8FC;
+  --surface:#FFFFFF;
+  --text:#1A2433;
+  --text-2:#4F5B6E;
+  --divider:#D5DEEA;
+  --focus:#1D4F91;
+  color-scheme:light;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --primary:#8AB4F8;
+    --primary-soft:#1E3354;
+    --bg:#0F141C;
+    --surface:#18202B;
+    --text:#E7ECF3;
+    --text-2:#A4AFBF;
+    --divider:#2E3A4B;
+    --focus:#8AB4F8;
+    color-scheme:dark;
+  }
+}
+*{box-sizing:border-box}
+body{
+  margin:0;
+  font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  background:var(--bg);
+  color:var(--text);
+  line-height:1.55;
+}
+.wrap{max-width:960px;margin:0 auto;padding:0 20px}
+.skip{
+  position:absolute;left:12px;top:-56px;z-index:10;
+  background:var(--surface);color:var(--text);
+  padding:12px 18px;border-radius:10px;border:1px solid var(--divider);
+  text-decoration:none;font-weight:600;
+}
+.skip:focus{top:12px}
+a{color:var(--primary)}
+a:focus-visible{outline:3px solid var(--focus);outline-offset:2px;border-radius:6px}
+.site-head{border-bottom:1px solid var(--divider);background:var(--surface)}
+.site-head .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:4px 14px;padding-top:12px;padding-bottom:12px}
+.site-head img{width:36px;height:36px;display:block}
+.brand{font-weight:700;font-size:1.15rem;margin-right:auto;white-space:nowrap}
+.head-nav{display:flex;gap:4px;list-style:none;margin:0;padding:0}
+.head-nav a{
+  display:inline-flex;align-items:center;min-height:44px;padding:6px 12px;
+  border-radius:8px;text-decoration:none;font-weight:600;
+}
+.head-nav a:hover{background:var(--primary-soft)}
+.hero{display:flex;flex-wrap:wrap;gap:36px;align-items:flex-start;padding:32px 0 8px}
+.hero-text{flex:1 1 300px;min-width:0}
+h1{font-size:2rem;line-height:1.2;margin:0 0 10px}
+.tagline{font-size:1.08rem;color:var(--text-2);margin:0 0 22px;max-width:34rem}
+.btn{
+  display:inline-flex;align-items:center;gap:12px;min-height:54px;
+  padding:14px 26px;border-radius:12px;
+  background:linear-gradient(135deg,#1D4F91,#2F6DB5);
+  color:#FFFFFF;font-weight:700;font-size:1.08rem;text-decoration:none;
+}
+.btn:hover{filter:brightness(1.08)}
+.btn:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+.dl-meta{color:var(--text-2);font-size:.95rem;margin:12px 0 0}
+.hero-fig{flex:1 1 320px;min-width:0;margin:0}
+.ill{width:100%;max-width:560px;height:auto;display:block}
+.ill text{font-family:inherit}
+.ill-window{fill:var(--surface);stroke:var(--divider)}
+.ill-chrome{fill:var(--primary-soft)}
+.ill-line{stroke:var(--divider)}
+.ill-t{fill:var(--text)}
+.ill-t2{fill:var(--text-2)}
+.ill-card{fill:var(--primary-soft)}
+.ill-track{fill:var(--divider)}
+.ill-dot{fill:var(--primary)}
+figcaption{color:var(--text-2);font-size:.9rem;margin-top:8px}
+section{padding:34px 0 8px}
+h2{font-size:1.4rem;margin:0 0 16px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px}
+.card{background:var(--surface);border:1px solid var(--divider);border-radius:12px;padding:18px 18px 20px}
+.card h3{margin:0 0 6px;font-size:1.06rem}
+.card p{margin:0;color:var(--text-2)}
+.steps{margin:0;padding-left:1.4rem}
+.steps li{margin:0 0 12px}
+.note{
+  background:var(--primary-soft);border-radius:10px;
+  padding:12px 16px;margin:14px 0 0;color:var(--text);
+}
+.site-foot{border-top:1px solid var(--divider);margin-top:36px}
+.site-foot .wrap{padding-top:20px;padding-bottom:40px}
+.site-foot p{margin:0 0 6px;color:var(--text-2);font-size:.95rem}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<header class="site-head">
+  <div class="wrap">
+    <img src="assets/logo.svg" alt="Huz Expense logo" width="36" height="36">
+    <span class="brand">Huz Expense</span>
+    <nav aria-label="Page sections">
+      <ul class="head-nav">
+        <li><a href="#features">Features</a></li>
+        <li><a href="#install">Install</a></li>
+        <li><a href="#privacy">Privacy</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main id="main" class="wrap">
+  <div class="hero">
+    <div class="hero-text">
+      <h1>Huz Expense for Windows</h1>
+      <p class="tagline">A family expense tracker for amounts in Indian rupees, shown with Indian digit grouping. Sign in with Google and your entries sync between every device that uses the same Google account.</p>
+      <p>
+        <a class="btn" href="https://github.com/HUZ-Apps/huz-expense-downloads/releases/download/v0.1.0/HuzExpense-0.1.0-setup.exe">
+          <svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v10M5 9l5 5 5-5M4 17h12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          Download for Windows
+        </a>
+      </p>
+      <p class="dl-meta">Version 0.1.0, file HuzExpense-0.1.0-setup.exe, 18.3 MB, for 64-bit Windows.</p>
+    </div>
+    <figure class="hero-fig">
+      <svg class="ill" viewBox="0 0 560 380" role="img" aria-label="Drawing of the Huz Expense month view with made up figures">
+        <defs>
+          <linearGradient id="hgrad" x1="0" y1="0" x2="1" y2="0">
+            <stop offset="0" stop-color="#1D4F91"/>
+            <stop offset="1" stop-color="#2F6DB5"/>
+          </linearGradient>
+        </defs>
+        <rect class="ill-window" x="2" y="2" width="556" height="376" rx="14" stroke-width="2"/>
+        <rect class="ill-chrome" x="2" y="2" width="556" height="36" rx="14"/>
+        <rect class="ill-chrome" x="2" y="20" width="556" height="18"/>
+        <circle cx="26" cy="20" r="6" fill="#98A4B5"/>
+        <circle cx="46" cy="20" r="6" fill="#98A4B5"/>
+        <circle cx="66" cy="20" r="6" fill="#98A4B5"/>
+        <text class="ill-t2" x="280" y="25" text-anchor="middle" font-size="14">Huz Expense</text>
+        <line class="ill-line" x1="2" y1="38" x2="558" y2="38" stroke-width="2"/>
+        <line class="ill-line" x1="106" y1="38" x2="106" y2="378" stroke-width="2"/>
+        <rect class="ill-card" x="14" y="56" width="80" height="28" rx="8"/>
+        <text class="ill-t" x="26" y="75" font-size="13" font-weight="600">Month</text>
+        <text class="ill-t2" x="26" y="111" font-size="13">Reports</text>
+        <text class="ill-t2" x="26" y="147" font-size="13">Recurring</text>
+        <text class="ill-t2" x="26" y="183" font-size="13">Settings</text>
+        <text class="ill-t" x="126" y="70" font-size="18" font-weight="600">November 2026</text>
+        <text class="ill-t2" x="404" y="70" font-size="16">&lt;</text>
+        <text class="ill-t2" x="428" y="70" font-size="16">&gt;</text>
+        <rect class="ill-card" x="126" y="88" width="126" height="64" rx="10"/>
+        <rect class="ill-card" x="268" y="88" width="126" height="64" rx="10"/>
+        <rect class="ill-card" x="410" y="88" width="126" height="64" rx="10"/>
+        <text class="ill-t2" x="140" y="110" font-size="12">Income</text>
+        <text class="ill-t" x="140" y="134" font-size="15" font-weight="600">₹52,000</text>
+        <text class="ill-t2" x="282" y="110" font-size="12">Spent</text>
+        <text class="ill-t" x="282" y="134" font-size="15" font-weight="600">₹31,450</text>
+        <text class="ill-t2" x="424" y="110" font-size="12">Saved</text>
+        <text class="ill-t" x="424" y="134" font-size="15" font-weight="600">₹20,550</text>
+        <text class="ill-t2" x="126" y="178" font-size="12">Groceries budget</text>
+        <rect class="ill-track" x="126" y="186" width="410" height="10" rx="5"/>
+        <rect x="126" y="186" width="268" height="10" rx="5" fill="url(#hgrad)"/>
+        <text class="ill-t" x="126" y="226" font-size="14" font-weight="600">Latest entries</text>
+        <circle class="ill-dot" cx="132" cy="244" r="5"/>
+        <text class="ill-t" x="148" y="249" font-size="13">Salary</text>
+        <text class="ill-t" x="536" y="249" font-size="13" text-anchor="end">₹45,000</text>
+        <circle class="ill-dot" cx="132" cy="274" r="5"/>
+        <text class="ill-t" x="148" y="279" font-size="13">Rent</text>
+        <text class="ill-t" x="536" y="279" font-size="13" text-anchor="end">₹12,000</text>
+        <circle class="ill-dot" cx="132" cy="304" r="5"/>
+        <text class="ill-t" x="148" y="309" font-size="13">Groceries</text>
+        <text class="ill-t" x="536" y="309" font-size="13" text-anchor="end">₹2,340</text>
+        <circle class="ill-dot" cx="132" cy="334" r="5"/>
+        <text class="ill-t" x="148" y="339" font-size="13">Transport</text>
+        <text class="ill-t" x="536" y="339" font-size="13" text-anchor="end">₹1,120</text>
+      </svg>
+      <figcaption>Sample data. The figures in this drawing are made up.</figcaption>
+    </figure>
+  </div>
+
+  <section id="features" aria-labelledby="features-h">
+    <h2 id="features-h">What you get</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>Sign in with Google</h3>
+        <p>One sign in on each device. Entries sync between devices that use the same Google account.</p>
+      </div>
+      <div class="card">
+        <h3>Family ledgers</h3>
+        <p>Share a ledger with your family using Owner, Editor and Viewer roles. You always have a private personal ledger too.</p>
+      </div>
+      <div class="card">
+        <h3>Month view and budgets</h3>
+        <p>See each month at a glance, grouped by day, with categories and budgets.</p>
+      </div>
+      <div class="card">
+        <h3>Repeating items and reminders</h3>
+        <p>Rent, salary and other regular items add their entries on their own. Reminders help you add the rest.</p>
+      </div>
+      <div class="card">
+        <h3>Import and export</h3>
+        <p>Import entries from Excel (.xlsx) or CSV files. Export to Excel or CSV.</p>
+      </div>
+      <div class="card">
+        <h3>App lock and shortcuts</h3>
+        <p>Lock the app with an optional PIN. Press N for a new entry, Ctrl+F to search, left and right arrows to change month, F1 for the list of shortcuts.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="install" aria-labelledby="install-h">
+    <h2 id="install-h">Install in three steps</h2>
+    <ol class="steps">
+      <li>Download the installer with the button on this page.</li>
+      <li>Run the file. The installer is not code signed yet, so Windows may show "Windows protected your PC". Only if you downloaded the file from this page, choose <strong>More info</strong> and then <strong>Run anyway</strong>.</li>
+      <li>Open Huz Expense and sign in with Google.</li>
+    </ol>
+    <p class="note">The download is the file HuzExpense-0.1.0-setup.exe, version 0.1.0, 18.3 MB, for 64-bit Windows.</p>
+  </section>
+
+  <section id="privacy" aria-labelledby="privacy-h">
+    <h2 id="privacy-h">Privacy</h2>
+    <p>No ads, no analytics, no crash reporting. Your data is not sold. Entries are stored in a Google Firebase cloud database.</p>
+  </section>
+</main>
+<footer class="site-foot">
+  <div class="wrap">
+    <p>Huz Expense is not open source. Copyright 2026 HUZ Apps. All rights reserved.</p>
+    <p>This page offers the installer only and does not contain the source code.</p>
+  </div>
+</footer>
+</body>
+</html>
