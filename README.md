@@ -2,7 +2,9 @@
   <img src="assets/banner.svg" alt="Huz Expense, a family expense tracker for Windows" width="880">
 </p>
 
-Amounts are shown in Indian rupees with Indian digit grouping. Sign in with Google and your entries sync between devices that use the same Google account.
+Huz Expense by HUZ Apps is a family expense tracker for Windows. Amounts are shown in Indian rupees with Indian digit grouping. Sign in with Google and your entries sync between devices that use the same Google account.
+
+Website: [huz-apps.github.io/huz-expense-downloads](https://huz-apps.github.io/huz-expense-downloads/)
 
 ## Download for Windows
 
@@ -31,6 +33,8 @@ Version 0.1.0, file `HuzExpense-0.1.0-setup.exe`, 18.3 MB, for 64-bit Windows.
 ## Privacy
 
 No ads, no analytics, no crash reporting. Your data is not sold. Entries are stored in a Google Firebase cloud database.
+
+Read the full [privacy policy](https://huz-apps.github.io/huz-expense-downloads/privacy.html), or learn how to [delete your account and data](https://huz-apps.github.io/huz-expense-downloads/delete-account.html).
 
 ## Ownership
 
