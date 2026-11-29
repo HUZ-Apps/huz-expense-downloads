@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="880" height="220" viewBox="0 0 880 220" role="img">
-  <title>Huz Expense, a family expense tracker for Windows</title>
+  <title>HUZ Expense, a family expense tracker for Windows</title>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#0B1F3A"/>
@@ -20,6 +20,6 @@
 <path d="M-72,-88 H72 M-72,-34 H72 M-60,-88 H-2 C66,-88 66,18 -2,18 H-60 L52,122" stroke="#fff" stroke-width="50"/>
 <path d="M-72,-88 H72 M-72,-34 H72 M-60,-88 H-2 C66,-88 66,18 -2,18 H-60 L52,122" stroke="#1D4F91" stroke-width="26"/></g>
   </svg>
-  <text x="216" y="102" font-family="Segoe UI, Arial, sans-serif" font-size="46" font-weight="700" fill="#FFFFFF">Huz Expense</text>
+  <text x="216" y="102" font-family="Segoe UI, Arial, sans-serif" font-size="46" font-weight="700" fill="#FFFFFF">HUZ Expense</text>
   <text x="216" y="150" font-family="Segoe UI, Arial, sans-serif" font-size="23" fill="#E0EAF7">A family expense tracker for Windows</text>
 </svg>

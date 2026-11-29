@@ -1,15 +1,15 @@
 <p>
-  <img src="assets/banner.svg" alt="Huz Expense, a family expense tracker for Windows" width="880">
+  <img src="assets/banner.svg" alt="HUZ Expense, a family expense tracker for Windows" width="880">
 </p>
 
-Huz Expense by HUZ Apps is a family expense tracker for Windows. Amounts are shown in Indian rupees with Indian digit grouping. Sign in with Google and your entries sync between devices that use the same Google account.
+HUZ Expense by HUZ Apps is a family expense tracker for Windows. Amounts are shown in Indian rupees with Indian digit grouping. Sign in with Google and your entries sync between devices that use the same Google account.
 
 Website: [huz-apps.github.io/huz-expense-downloads](https://huz-apps.github.io/huz-expense-downloads/)
 
 ## Download for Windows
 
 <p>
-  <a href="https://github.com/HUZ-Apps/huz-expense-downloads/releases/download/v0.1.0/HuzExpense-0.1.0-setup.exe"><img src="assets/download-button.svg" alt="Download Huz Expense for Windows" width="320"></a>
+  <a href="https://github.com/HUZ-Apps/huz-expense-downloads/releases/download/v0.1.0/HuzExpense-0.1.0-setup.exe"><img src="assets/download-button.svg" alt="Download HUZ Expense for Windows" width="320"></a>
 </p>
 
 Version 0.1.0, file `HuzExpense-0.1.0-setup.exe`, 18.3 MB, for 64-bit Windows.
@@ -28,7 +28,7 @@ Version 0.1.0, file `HuzExpense-0.1.0-setup.exe`, 18.3 MB, for 64-bit Windows.
 
 1. Download the installer with the button above.
 2. Run the file. The installer is not code signed yet, so Windows may show "Windows protected your PC". Only if you downloaded the file from this page, choose **More info** and then **Run anyway**.
-3. Open Huz Expense and sign in with Google.
+3. Open HUZ Expense and sign in with Google.
 
 ## Privacy
 
@@ -38,6 +38,6 @@ Read the full [privacy policy](https://huz-apps.github.io/huz-expense-downloads/
 
 ## Ownership
 
-Huz Expense is not open source. Copyright 2026 HUZ Apps. All rights reserved.
+HUZ Expense is not open source. Copyright 2026 HUZ Apps. All rights reserved.
 
 This page offers the installer only and does not contain the source code.
