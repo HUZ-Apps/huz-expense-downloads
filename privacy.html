@@ -92,14 +92,15 @@ li{margin:0 0 8px}
 <main id="main" class="wrap">
   <h1>HUZ Expense privacy policy</h1>
   <p>HUZ Expense is an expense tracker for Android and Windows from Vignesh S (HUZ Apps).</p>
-  <p class="meta">Effective date: 29 November 2026</p>
+  <p class="meta">Effective date: 30 November 2026</p>
   <p class="meta">Contact: <a href="mailto:svignesshh@gmail.com">svignesshh@gmail.com</a></p>
 
   <h2>Summary</h2>
   <ul>
     <li>You sign in with Google (name, email address, profile picture). Entries sync via a Google Firebase cloud database.</li>
     <li>Optional on Android: detect spends from payment notifications, limited to apps you pick. Full message text never leaves your phone. The app never asks for SMS permission and cannot read SMS.</li>
-    <li>Only shared ledger members see its data. No ads, analytics or crash reporting. We do not sell your data. Export entries or delete your account in the app or by email. Some shared data remains (see below).</li>
+    <li>Optional on Android: share a payment receipt picture to fill in an entry. The picture is read on your phone and is not saved or uploaded.</li>
+    <li>Only shared ledger members see its data. No ads. We add no analytics or crash reporting of our own. The Android app includes Google ML Kit to read receipt pictures, and ML Kit sends Google technical diagnostics (see below). We do not sell your data. Export entries or delete your account in the app or by email. Some shared data remains (see below).</li>
   </ul>
 
   <h2>What data the app handles, and why</h2>
@@ -114,8 +115,12 @@ li{margin:0 0 8px}
   <p>Auto capture turns notifications from your listed apps into drafts: direction, amount, merchant, bank, account or card last four digits, reference, sender ID, time, confidence, parser rule, source, status, category and a duplicate detection key. Drafts wait in the Review inbox until you confirm one.</p>
   <p>Full message text is never uploaded and never enters the draft database. It waits in private phone storage until the app reads and deletes it. Anything unread is discarded after seven days when the app next reads the queue. Messages that fail to process are retried. Confirming a draft uploads the date, amount, category, merchant name, source mark, your user ID, timestamps and month, plus a duplicate detection key: amount and reference number, or without one, amount, a ten minute time block and account last four digits.</p>
 
+  <h3>Payment receipt pictures (Android, optional)</h3>
+  <p>You can share one payment receipt picture from another app to HUZ Expense. The app reads the picture on your phone with Google ML Kit text recognition. The app does not save or upload the picture or the text read from it. It fills in the amount, payee, date, reference number, account last four digits and direction as a draft on your phone, and nothing is added to a ledger until you tap Save. Saving uploads the same kind of details as a confirmed detected spend, with any changes you made.</p>
+  <p>Google states that ML Kit processes the picture on your phone and does not send the picture, the text or the result to Google. ML Kit may contact Google servers for fixes and updated models, and sends Google technical diagnostics and usage measurements: device details (such as maker, model and Android version), app details (name and version), an identifier for the installation that is not meant to identify you or your device, performance figures, settings used, input and output sizes, event types and error codes. Google receives these over an encrypted connection and says it does not pass them to third parties. The app has no switch for this. Details: <a href="https://developers.google.com/ml-kit/android-data-disclosure">https://developers.google.com/ml-kit/android-data-disclosure</a></p>
+
   <h3>Files, and what stays on your device</h3>
-  <p>Shared text is parsed on the device and dropped. A bank statement CSV becomes drafts, and approved rows of an Excel or CSV entries file go to your ledger in the cloud. Unconfirmed drafts, learned merchant categories, app lock PIN, hide amounts, reminder times and capture settings stay only on your device. The PIN is only a salted hash in OS secure storage. On Android, a copy of the last export can stay in the app cache until the next share.</p>
+  <p>Shared text is parsed on the device and dropped. A bank statement CSV becomes drafts, and approved rows of an Excel or CSV entries file go to your ledger in the cloud. Unconfirmed drafts, learned merchant categories, app lock PIN, hide amounts, reminder times, capture settings and the months in which you checked your holding stay only on your device. The PIN is only a salted hash in OS secure storage. On Android, a copy of the last export can stay in the app cache until the next share.</p>
 
   <h2>Notification access</h2>
   <p>Auto capture is optional. One time codes, promotions, failures and balance alerts are filtered out. Turn it off any time to stop all content reading. Confirmed drafts stay on the device to prevent repeat suggestions. Signing out removes drafts and learned merchants.</p>
@@ -127,7 +132,7 @@ li{margin:0 0 8px}
     <li>A personal ledger is yours alone. A shared ledger is visible to members only, enforced by database security rules.</li>
     <li>Owners manage members. Editors can change and delete any member's entries. Viewers only read.</li>
   </ul>
-  <p>Data goes to Google as hosting provider, members of ledgers you share, and anyone you send an export.</p>
+  <p>Data goes to Google as hosting provider, members of ledgers you share, and anyone you send an export. On Android, Google also receives the ML Kit diagnostics described above.</p>
 
   <h2>Where data is stored and how it is protected</h2>
   <p>The cloud database and server side functions run in Google's Mumbai, India region (asia-south1). Google runs sign-in in the United States. Per its privacy page, Google processes email addresses, IP addresses and user agents for security, keeps logged IP addresses for a few weeks, removes sign-in data within 180 days after deletion, and encrypts data in transit and at rest. Details: <a href="https://firebase.google.com/support/privacy">https://firebase.google.com/support/privacy</a> and <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a>.</p>
