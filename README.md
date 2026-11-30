@@ -32,7 +32,7 @@ Version 0.1.0, file `HuzExpense-0.1.0-setup.exe`, 18.3 MB, for 64-bit Windows.
 
 ## Privacy
 
-No ads, no analytics, no crash reporting. Your data is not sold. Entries are stored in a Google Firebase cloud database.
+No ads. We add no analytics or crash reporting of our own. The Android app includes Google ML Kit to read receipt pictures, which sends Google technical diagnostics. Your data is not sold. Entries are stored in a Google Firebase cloud database.
 
 Read the full [privacy policy](https://huz-apps.github.io/huz-expense-downloads/privacy.html), or learn how to [delete your account and data](https://huz-apps.github.io/huz-expense-downloads/delete-account.html).
 
